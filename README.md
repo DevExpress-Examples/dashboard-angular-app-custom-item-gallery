@@ -4,9 +4,9 @@
 [![](https://img.shields.io/badge/📖_How_to_use_DevExpress_Examples-e9f6fc?style=flat-square)](https://docs.devexpress.com/GeneralInformation/403183)
 [![](https://img.shields.io/badge/💬_Leave_Feedback-feecdd?style=flat-square)](#does-this-example-address-your-development-requirementsobjectives)
 <!-- default badges end -->
-# Dashboard for Angular - Custom Item Gallery
+# Dashboard for Angular — Custom Item Gallery
 
-This example contains source code for the most requested custom items you can use in your Web Dashboard application. Use these items as is or tailor them to your requirements. In this application, you can add custom items from the **Custom Items** group in the [Toolbox](https://docs.devexpress.com/Dashboard/117442/web-dashboard/ui-elements-and-customization/ui-elements/toolbox):
+This example includes source code for custom DevExpress Dashboard items (available for use in your DevExpress-powered web application). Use these items as is or tailor them to address business requirements. Once you install this sample, you can add the following custom items from the **Custom Items** [Toolbox](https://docs.devexpress.com/Dashboard/117442/web-dashboard/ui-elements-and-customization/ui-elements/toolbox) group:
 
 ![Custom Items group in the Web Dashboard Toolbox](images/toolbox.png)
 
@@ -57,7 +57,7 @@ Open `http://localhost:4200/` in your browser to view results. The application d
 
 ## Country Sales Dashboard
 
-The dashboard displays product sales for the selected category. Use the _Country_ parameter to filter data by country. Select a category in the Polar Chart to display product sales for this category in the table.
+The dashboard displays product sales for the selected category. Use the _Country_ parameter to filter data by country. Select a category within the Polar Chart to display product sales for this category in the table.
 
 This dashboard contains the following custom items:
 
@@ -65,7 +65,7 @@ This dashboard contains the following custom items:
 
 **View Script**: [simple-table-item.ts](dashboard-angular-app/src/app/extensions/simple-table-item.ts)
 
-The **Simple Table** custom item displays measure/dimension values in an HTML table. You can use this item as a detail item along with the Master-Filtering feature. The item supports the following setting that you can configure in the Web Dashboard UI:
+The **Simple Table** custom item displays measure/dimension values in an HTML table. You can use this item as a detail item along with our Master-Filtering feature. The item supports the following configurable settings:
 
 ![Simple Table custom item and its Show Headers option](images/simple-table-item.png)
 
@@ -75,20 +75,20 @@ The **Simple Table** custom item displays measure/dimension values in an HTML ta
 
 **View Script**: [funnel-d3-item.ts](dashboard-angular-app/src/app/extensions/funnel-d3-item.ts)
 
-The **Funnel D3** custom item uses the third-party [d3-funnel](https://github.com/jakezatecky/d3-funnel/blob/master/README.md) JavaScript library to render a funnel chart. The item supports the following settings that you can configure in the Web Dashboard UI:
+The **Funnel D3** custom item uses the third-party [d3-funnel](https://github.com/jakezatecky/d3-funnel/blob/master/README.md) JavaScript library to render a funnel chart. The item supports the following configurable settings:
 
 ![Funnel D3 custom item and its Fill Type, Curved, Dynamic Height, and Pinch Count options](images/funnel-d3-item.png)
 
-- **Fill Type** - Specifies whether the funnel chart has a solid or gradient fill. The default value is `Solid`.
+- **Fill Type** - Specifies whether the funnel chart displays a solid or gradient fill. The default value is `Solid`.
 - **Curved** - Specifies whether the funnel is curved. The default value is `No`.
-- **Dynamic Height** - Specifies whether each block's height is proportional to its value. The default value is `Yes`.
-- **Pinch Count** - Specifies how many blocks to pinch at the bottom to create a funnel "neck". The default value is `0`.
+- **Dynamic Height** - Specifies whether block height is proportional to its value. The default value is `Yes`.
+- **Pinch Count** - Specifies the number of blocks to pinch at the bottom to create a funnel "neck". The default value is `0`.
 
 ### Polar Chart Item
 
 **View Script**: [polar-chart-item.ts](dashboard-angular-app/src/app/extensions/polar-chart-item.ts)
 
-The **Polar Chart** custom item allows you to use the DevExtreme [dxPolarChart](https://js.devexpress.com/jquery/documentation/apireference/ui_components/dxpolarchart/) UI component in your dashboards. The item supports the following setting that you can configure in the Web Dashboard UI:
+The **Polar Chart** custom item allows you to use the DevExtreme [dxPolarChart](https://js.devexpress.com/jquery/documentation/apireference/ui_components/dxpolarchart/) UI component in your dashboards. The item supports the following configurable settings:
 
 ![Polar Chart custom item and its Display Labels option](images/polar-chart-item.png)
 
@@ -98,13 +98,13 @@ The **Polar Chart** custom item allows you to use the DevExtreme [dxPolarChart](
 
 **View Script**: [parameter-item.ts](dashboard-angular-app/src/app/extensions/parameter-item.ts)
 
-The **Parameter** custom item renders the [Dashboard Parameters dialog](https://docs.devexpress.com/Dashboard/117571) content inside the dashboard layout and allows you to edit and submit parameter values. The item supports the following settings that you can configure in the Web Dashboard UI:
+The **Parameter** custom item renders [Dashboard Parameters dialog](https://docs.devexpress.com/Dashboard/117571) content within the dashboard layout and allows you to edit and submit parameter values. The item supports the following configurable settings:
 
 ![Parameter custom item and its Show Headers, Show Parameter Name, and Automatic Updates options](images/parameter-item.png)
 
 - **Show Headers** - Specifies whether to display headers in the parameter table. The default value is `On`.
 - **Show Parameter Name** - Specifies whether to display the first column with parameter names. The default value is `On`.
-- **Automatic Updates** - Specifies whether the item updates parameter values automatically. When this option is `On`, the item hides the **Submit** and **Reset** buttons. The default value is `Off`.
+- **Automatic Updates** - Specifies whether the item updates parameter values automatically. When this option is `On`, the item hides both the **Submit** and **Reset** buttons. The default value is `Off`.
 
 ## Country Info Dashboard
 
@@ -116,12 +116,12 @@ This dashboard contains the following custom items:
 
 **View Script**: [online-map-item.ts](dashboard-angular-app/src/app/extensions/online-map-item.ts)
 
-The **Online Map** custom item allows you to place callouts on OpenStreetMap or Azure Maps using geographical coordinates. This item uses [dxMap](https://js.devexpress.com/jquery/documentation/apireference/ui_components/dxmap/) as an underlying UI component. The item supports the following settings that you can configure in the Web Dashboard UI:
+The **Online Map** custom item allows you to place callouts on OpenStreetMap or Azure Maps using geographic coordinates. This item uses the DevExpress Map control ([dxMap](https://js.devexpress.com/jquery/documentation/apireference/ui_components/dxmap/)) as its underlying UI component. The item supports the following configurable settings:
 
 ![Online Map custom item with markers on OpenStreetMap and its Provider and Display Mode options](images/online-map-item.png)
 
 - **Provider** - Specifies whether to display OpenStreetMap (default) or Azure Maps.
-- **Type** - Specifies the map type: `RoadMap` (default), `Satellite`, or `Hybrid`. This option is available for the Azure provider.
+- **Type** - Specifies map type: `RoadMap` (default), `Satellite`, or `Hybrid`. This option is available for the Azure provider.
 - **Display Mode** - Specifies whether to display markers, routes, or both. The default value is `Markers`.
 
 The OpenStreetMap provider uses the [OpenLayers](https://openlayers.org/) library (the `ol` package), which is registered in the `scripts` and `styles` sections of [angular.json](dashboard-angular-app/angular.json). No API key is required.
@@ -132,11 +132,11 @@ To use Azure Maps, specify your Azure Maps API key in the [online-map-item.ts](d
 
 **View Script**: [webpage-item.ts](dashboard-angular-app/src/app/extensions/webpage-item.ts)
 
-The **Web Page** custom item displays a single web page or a set of pages in an `<iframe>` element. You can use this item as a detail item along with the Master-Filtering feature. The item supports the following setting that you can configure in the Web Dashboard UI:
+The **Web Page** custom item displays a single web page or a set of pages in an `<iframe>` element. You can use this item as a detail item along with our Master-Filtering feature. The item supports the following configurable settings:
 
 ![Web Page custom item that displays a Wikipedia page and its URL option](images/web-page-item.png)
 
-- **URL** - Specifies a web page URL. You can set a single page or a set of pages (for example, `https://en.wikipedia.org/wiki/{0}`, the default value). If you add a dimension and specify the `{0}` placeholder, the item replaces the placeholder with the current dimension value and displays the page located at this address.
+- **URL** - Specifies a web page URL. You can set a single page or set of pages (for example, `https://en.wikipedia.org/wiki/{0}`, the default value). If you add a dimension and specify the `{0}` placeholder, the item replaces the placeholder with the current dimension value and displays the page located at this address.
 
 ## Tasks Dashboard
 
@@ -148,7 +148,7 @@ This dashboard contains the following custom item:
 
 **View Script**: [gantt-item.ts](dashboard-angular-app/src/app/extensions/gantt-item.ts)
 
-The **Gantt** custom item displays the task flow and dependencies between tasks. This item uses [dxGantt](https://js.devexpress.com/jquery/documentation/apireference/ui_components/dxgantt/) as an underlying UI component.
+Our **Gantt** custom item displays task flow and dependencies between tasks. This item uses DevExpress Gantt ([dxGantt](https://js.devexpress.com/jquery/documentation/apireference/ui_components/dxgantt/)) as its underlying UI component.
 
 ![Gantt custom item with a task list and a timeline](images/gantt-item.png)
 
@@ -168,7 +168,7 @@ The **Hierarchical Tree View** custom item displays hierarchical data. This item
 
 ## License
 
-DevExpress distributes these extensions under the **MIT** license (free and open-source), but you can only use them with a commercial DevExpress Dashboard software product. You can [review the license terms](https://www.devexpress.com/Support/EULAs/NetComponents.xml) or [download a free trial version](https://go.devexpress.com/DevExpressDownload_UniversalTrial.aspx) of the Dashboard suite at [DevExpress.com](https://www.devexpress.com).
+While DevExpress distributes these custom items/extensions under an **MIT** license (free and open-source), you can only use them if you own an active (non-expired) DevExpress Universal Subscription. Review the [DevExpress End User License Agreement](https://www.devexpress.com/Support/EULAs/NetComponents.xml) or [download a free trial version](https://go.devexpress.com/DevExpressDownload_UniversalTrial.aspx) of DevExpress Universal (includes DevExpress Dashboard) from [DevExpress.com](https://www.devexpress.com).
 
 ## Documentation
 
