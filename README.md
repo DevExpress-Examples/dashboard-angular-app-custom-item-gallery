@@ -168,7 +168,7 @@ The **Hierarchical Tree View** custom item displays hierarchical data. This item
 
 ## License
 
-While DevExpress distributes these custom items/extensions under an **MIT** license (free and open-source), you can only use them if you own an active (non-expired) DevExpress Universal Subscription. Review the [DevExpress End User License Agreement](https://www.devexpress.com/Support/EULAs/NetComponents.xml) or [download a free trial version](https://go.devexpress.com/DevExpressDownload_UniversalTrial.aspx) of DevExpress Universal (includes DevExpress Dashboard) from [DevExpress.com](https://www.devexpress.com).
+The custom items/extensions used in this sample are available free-of-charge if you own an active (non-expired) DevExpress Universal Subscription. Review the [DevExpress End User License Agreement](https://www.devexpress.com/Support/EULAs/NetComponents.xml) or [download a free trial version](https://go.devexpress.com/DevExpressDownload_UniversalTrial.aspx) of DevExpress Universal (includes DevExpress Dashboard) from [DevExpress.com](https://www.devexpress.com).
 
 ## Documentation
 
